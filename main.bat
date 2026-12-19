@@ -777,6 +777,7 @@ if /i "!QUALITY!"=="wav" (
         -x ^
         --audio-format wav ^
         --audio-quality 0 ^
+        --postprocessor-args "ExtractAudio+ffmpeg_o:-c:a pcm_f32le -ar 48000" ^
         --ffmpeg-location "%APP_DIR%ffmpeg.exe" ^
         -o "!OUTPUT_PATH!\%%(title)s.%%(ext)s" ^
         "!CURRENT_URL!"
